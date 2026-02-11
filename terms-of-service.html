@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Please read these terms carefully before using Ringo. By using the App, you agree to be bound by these terms." />
+  <meta name="author" content="Ringo" />
+  <meta name="robots" content="index, follow" />
+  <title>Terms of Service — Ringo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --primary: #5A81FA;
+      --primary-hover: #4A6FE5;
+      --primary-light: rgba(90, 129, 250, 0.08);
+      --dark-blue: #2B318A;
+      --dark: #1F1F1F;
+      --gray-blue: #6A6E83;
+      --light-gray-blue: #A8B1CE;
+      --light-bg: #F7F8FC;
+      --light-blue-bg: #F2F5FF;
+      --accent: #FBB03B;
+      --white: #FFFFFF;
+      --border: rgba(168, 177, 206, 0.25);
+      --shadow-sm: 0 1px 3px rgba(43, 49, 138, 0.04);
+      --radius-md: 16px;
+    }
+
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      letter-spacing: -1.4px;
+      color: var(--dark);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .nav {
+      position: sticky; top: 0; z-index: 1000;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border-bottom: 1px solid var(--border);
+      padding: 0 32px;
+    }
+
+    .nav-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; height: 64px;
+    }
+
+    .nav-logo {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 22px; font-weight: 800; letter-spacing: -1.8px; color: var(--dark-blue); text-decoration: none;
+    }
+
+    .nav-logo-icon {
+      width: 32px; height: 32px;
+      background: linear-gradient(135deg, var(--primary), var(--dark-blue));
+      border-radius: 9px; display: flex; align-items: center; justify-content: center;
+      color: white; font-size: 16px; font-weight: 800; letter-spacing: -1px;
+    }
+
+    .nav-links { display: flex; gap: 24px; list-style: none; }
+
+    .nav-links a {
+      font-size: 14px; font-weight: 500; color: var(--gray-blue);
+      letter-spacing: -0.5px; text-decoration: none; transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--dark); text-decoration: none; }
+
+    .page-header {
+      padding: 72px 32px 48px; background: var(--light-bg); border-bottom: 1px solid var(--border);
+    }
+
+    .page-header-inner { max-width: 800px; margin: 0 auto; }
+
+    .page-header .badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; background: var(--primary-light); color: var(--primary);
+      font-size: 13px; font-weight: 600; letter-spacing: -0.4px; border-radius: 100px; margin-bottom: 16px;
+    }
+
+    .page-header h1 {
+      font-size: 44px; font-weight: 800; letter-spacing: -2.8px; line-height: 1.08;
+      color: var(--dark); margin-bottom: 12px;
+    }
+
+    .page-header .subtitle {
+      font-size: 17px; color: var(--gray-blue); letter-spacing: -0.6px; line-height: 1.6;
+    }
+
+    .page-meta {
+      display: flex; gap: 24px; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border);
+    }
+
+    .page-meta-item { font-size: 13px; color: var(--light-gray-blue); letter-spacing: -0.3px; font-weight: 500; }
+    .page-meta-item strong { color: var(--gray-blue); font-weight: 600; }
+
+    .content-wrapper {
+      display: grid; grid-template-columns: 220px 1fr;
+      max-width: 1100px; margin: 0 auto; padding: 48px 32px 120px; gap: 64px;
+    }
+
+    .sidebar {
+      position: sticky; top: 96px; align-self: start; max-height: calc(100vh - 120px); overflow-y: auto;
+    }
+
+    .sidebar-title {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.8px;
+      text-transform: uppercase; color: var(--light-gray-blue); margin-bottom: 16px;
+    }
+
+    .sidebar-nav { list-style: none; display: flex; flex-direction: column; gap: 2px; }
+
+    .sidebar-nav a {
+      display: block; padding: 7px 12px; font-size: 13px; font-weight: 500;
+      color: var(--gray-blue); letter-spacing: -0.4px; border-radius: 8px;
+      text-decoration: none; transition: all 0.2s; line-height: 1.4;
+    }
+
+    .sidebar-nav a:hover { background: var(--light-bg); color: var(--dark); text-decoration: none; }
+    .sidebar-nav a.active { background: var(--primary-light); color: var(--primary); font-weight: 600; }
+
+    .article { max-width: 720px; }
+
+    .article h2 {
+      font-size: 26px; font-weight: 800; letter-spacing: -1.8px; line-height: 1.15;
+      color: var(--dark); margin-top: 56px; margin-bottom: 16px;
+      padding-top: 24px; border-top: 1px solid var(--border);
+    }
+
+    .article h2:first-child { margin-top: 0; padding-top: 0; border-top: none; }
+
+    .article h3 {
+      font-size: 18px; font-weight: 700; letter-spacing: -1px; line-height: 1.25;
+      color: var(--dark-blue); margin-top: 32px; margin-bottom: 10px;
+    }
+
+    .article p {
+      font-size: 15.5px; line-height: 1.7; color: var(--gray-blue);
+      letter-spacing: -0.5px; margin-bottom: 16px;
+    }
+
+    .article ul, .article ol { margin: 0 0 16px 0; padding-left: 24px; }
+
+    .article li {
+      font-size: 15px; line-height: 1.65; color: var(--gray-blue);
+      letter-spacing: -0.5px; margin-bottom: 8px;
+    }
+
+    .article li strong { color: var(--dark); }
+
+    .article table {
+      width: 100%; border-collapse: collapse; margin: 20px 0 24px;
+      font-size: 14px; letter-spacing: -0.4px;
+    }
+
+    .article table th {
+      text-align: left; padding: 12px 16px; background: var(--light-bg);
+      font-weight: 700; color: var(--dark); border: 1px solid var(--border); font-size: 13.5px;
+    }
+
+    .article table td {
+      padding: 11px 16px; border: 1px solid var(--border);
+      color: var(--gray-blue); line-height: 1.5; vertical-align: top;
+    }
+
+    .callout {
+      background: var(--light-blue-bg); border-left: 3px solid var(--primary);
+      border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 24px 0;
+    }
+
+    .callout p { color: var(--dark-blue); font-weight: 500; margin-bottom: 0; }
+
+    .callout-warning { background: rgba(251, 176, 59, 0.08); border-left-color: var(--accent); }
+    .callout-warning p { color: #92600A; }
+
+    .callout-red { background: rgba(239, 68, 68, 0.06); border-left-color: #EF4444; }
+    .callout-red p { color: #991B1B; }
+
+    .footer {
+      padding: 40px 32px; border-top: 1px solid var(--border); background: var(--light-bg);
+    }
+
+    .footer-inner {
+      max-width: 1100px; margin: 0 auto; display: flex;
+      justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;
+    }
+
+    .footer-copy { font-size: 13px; color: var(--light-gray-blue); letter-spacing: -0.3px; font-weight: 500; }
+
+    .footer-links { display: flex; gap: 24px; list-style: none; }
+
+    .footer-links a {
+      font-size: 13px; color: var(--gray-blue); letter-spacing: -0.4px;
+      font-weight: 500; text-decoration: none;
+    }
+
+    .footer-links a:hover { color: var(--primary); text-decoration: none; }
+
+    @media (max-width: 900px) {
+      .content-wrapper { grid-template-columns: 1fr; gap: 0; }
+      .sidebar { display: none; }
+      .page-header h1 { font-size: 32px; letter-spacing: -2px; }
+    }
+
+    @media (max-width: 600px) {
+      .page-header { padding: 48px 20px 32px; }
+      .content-wrapper { padding: 32px 20px 80px; }
+      .page-meta { flex-direction: column; gap: 8px; }
+      .nav-links { display: none; }
+      .footer-inner { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">R</div>
+        Ringo
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-of-service.html" style="color: var(--dark);">Terms of Service</a></li>
+        <li><a href="mailto:ringohelp@gmail.com">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <div class="page-header-inner">
+      <span class="badge">📜 Legal</span>
+      <h1>Terms of Service</h1>
+      <p class="subtitle">Please read these terms carefully before using Ringo. By using the App, you agree to be bound by these terms.</p>
+      <div class="page-meta">
+        <div class="page-meta-item"><strong>Effective Date:</strong> February 11, 2026</div>
+        <div class="page-meta-item"><strong>Last Updated:</strong> February 11, 2026</div>
+        <div class="page-meta-item"><strong>Version:</strong> 1.0</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENT -->
+  <div class="content-wrapper">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-title">On this page</div>
+      <ul class="sidebar-nav" id="sidebarNav">
+        <li><a href="#acceptance" class="active">Acceptance of Terms</a></li>
+        <li><a href="#description">Service Description</a></li>
+        <li><a href="#eligibility">Eligibility</a></li>
+        <li><a href="#accounts">Accounts</a></li>
+        <li><a href="#credits">Credits & Billing</a></li>
+        <li><a href="#acceptable-use">Acceptable Use</a></li>
+        <li><a href="#messaging">Messaging Compliance</a></li>
+        <li><a href="#customer-data">Customer Data</a></li>
+        <li><a href="#ip">Intellectual Property</a></li>
+        <li><a href="#third-party">Third-Party Services</a></li>
+        <li><a href="#disclaimers">Disclaimers</a></li>
+        <li><a href="#limitation">Limitation of Liability</a></li>
+        <li><a href="#indemnification">Indemnification</a></li>
+        <li><a href="#termination">Termination</a></li>
+        <li><a href="#dispute">Dispute Resolution</a></li>
+        <li><a href="#changes">Changes to Terms</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </aside>
+
+    <!-- Article -->
+    <article class="article">
+
+      <!-- 1 -->
+      <h2 id="acceptance">1. Acceptance of Terms</h2>
+      <p>These Terms of Service ("Terms") constitute a legally binding agreement between you ("you," "your," or "Business User") and Ringo ("we," "our," or "us") governing your access to and use of the Ringo mobile application (the "App") and related services (collectively, the "Service").</p>
+      <p>By creating an account, accessing, or using the Service, you agree to be bound by these Terms and our <a href="privacy-policy.html">Privacy Policy</a>, which is incorporated herein by reference. If you do not agree to these Terms, do not use the Service.</p>
+      <p>If you are using the Service on behalf of a business or legal entity, you represent and warrant that you have the authority to bind that entity to these Terms, and "you" refers to that entity.</p>
+
+      <!-- 2 -->
+      <h2 id="description">2. Service Description</h2>
+      <p>Ringo is a B2B appointment reminder platform that enables small businesses to:</p>
+      <ul>
+        <li>Create and manage customer appointment records</li>
+        <li>Send automated appointment reminders through multiple communication channels (WhatsApp, SMS, Email, Telegram, Facebook Messenger, LINE)</li>
+        <li>Manage message templates for various reminder scenarios</li>
+        <li>Track delivery status, customer confirmations, and analytics</li>
+        <li>Manage multiple business profiles from a single account</li>
+        <li>Purchase messaging credits through Apple In-App Purchases</li>
+      </ul>
+      <p>Ringo acts as a platform that facilitates message delivery on your behalf through third-party communication providers. We are not a telecommunications carrier, messaging service, or healthcare provider.</p>
+
+      <!-- 3 -->
+      <h2 id="eligibility">3. Eligibility</h2>
+      <p>To use the Service, you must:</p>
+      <ul>
+        <li>Be at least 18 years of age (or the age of majority in your jurisdiction)</li>
+        <li>Be a legitimate business owner, operator, or authorized representative</li>
+        <li>Have the legal authority to enter into these Terms</li>
+        <li>Not be prohibited from using the Service under applicable laws</li>
+        <li>Provide accurate, current, and complete information during registration</li>
+      </ul>
+      <p>Ringo is designed for business use. Consumer or personal use of the Service for non-business purposes is not supported.</p>
+
+      <!-- 4 -->
+      <h2 id="accounts">4. Accounts & Registration</h2>
+
+      <h3>4.1 Account Security</h3>
+      <p>You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account. You agree to immediately notify us at <a href="mailto:ringohelp@gmail.com">ringohelp@gmail.com</a> of any unauthorized use of your account or any other security breach.</p>
+
+      <h3>4.2 Account Information</h3>
+      <p>You agree to provide accurate, current, and complete information during registration and to update such information to keep it accurate, current, and complete. We reserve the right to suspend or terminate accounts with inaccurate, fraudulent, or incomplete information.</p>
+
+      <h3>4.3 Multi-User Access</h3>
+      <p>If you grant access to team members through Ringo's role-based access system (Owner, Admin, Staff, Viewer), you are responsible for their compliance with these Terms. You are liable for all actions taken by team members under your account.</p>
+
+      <h3>4.4 Account Deletion</h3>
+      <p>You may delete your account at any time from within the App (Settings → Account → Delete Account). Upon deletion, all your data will be permanently removed in accordance with our <a href="privacy-policy.html">Privacy Policy</a>. Unused credits are non-refundable upon voluntary account deletion.</p>
+
+      <!-- 5 -->
+      <h2 id="credits">5. Credits, Billing & Payments</h2>
+
+      <h3>5.1 Credit System</h3>
+      <p>The Service operates on a credit-based billing model. Credits are consumed when messages are sent. Different communication channels consume different numbers of credits per message:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Channel</th>
+            <th>Credits per Message</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Email</td><td>1 credit</td></tr>
+          <tr><td>Telegram</td><td>1 credit</td></tr>
+          <tr><td>SMS (domestic)</td><td>2 credits</td></tr>
+          <tr><td>Facebook Messenger</td><td>2 credits</td></tr>
+          <tr><td>WhatsApp</td><td>3 credits</td></tr>
+          <tr><td>LINE</td><td>3 credits</td></tr>
+          <tr><td>SMS (international)</td><td>4 credits</td></tr>
+        </tbody>
+      </table>
+      <p>Credit costs are subject to change. We will notify you of changes at least 30 days in advance via in-app notification and email.</p>
+
+      <h3>5.2 Purchasing Credits</h3>
+      <p>Credits are purchased through Apple's In-App Purchase system. All purchases are subject to Apple's terms and conditions. Prices are displayed in your local currency as determined by your App Store account.</p>
+
+      <h3>5.3 Free Credits</h3>
+      <p>New accounts receive 50 free credits upon registration. Additional free credits may be earned through referral programs or promotional offers. Free credits are subject to the same usage terms as purchased credits and have no cash value.</p>
+
+      <h3>5.4 Refund Policy</h3>
+
+      <div class="callout-warning callout">
+        <p>Credits are consumable digital goods. Once purchased, credits are non-refundable except where required by applicable law. For refund requests related to App Store purchases, please contact Apple Support directly through your purchase history in Settings → Apple ID → Media & Purchases.</p>
+      </div>
+
+      <p>If you believe you were charged in error or credits were incorrectly deducted (e.g., a message that failed to send but was charged), contact us at <a href="mailto:ringohelp@gmail.com">ringohelp@gmail.com</a> with details. We will investigate and restore credits where appropriate within 5 business days.</p>
+
+      <h3>5.5 Credit Expiration</h3>
+      <p>Purchased credits do not expire as long as your account remains active. If your account is inactive (no logins or message sends) for 12 consecutive months, we will notify you via email 30 days before any action is taken on your account.</p>
+
+      <h3>5.6 Auto-Top-Up</h3>
+      <p>If you enable Auto-Top-Up, you authorize recurring purchases through Apple In-App Purchase when your balance falls below your configured threshold. You can disable Auto-Top-Up at any time in Settings. Disabling Auto-Top-Up does not affect credits already purchased.</p>
+
+      <!-- 6 -->
+      <h2 id="acceptable-use">6. Acceptable Use Policy</h2>
+      <p>You agree to use the Service only for lawful purposes and in accordance with these Terms. You must NOT use the Service to:</p>
+      <ul>
+        <li><strong>Send spam or unsolicited messages:</strong> All messages sent through Ringo must be appointment-related communications to individuals with whom you have a legitimate business relationship.</li>
+        <li><strong>Send fraudulent, misleading, or deceptive content:</strong> Messages must accurately represent your business and the purpose of the communication.</li>
+        <li><strong>Harass, abuse, or threaten anyone:</strong> Messages must not contain threatening, harassing, abusive, defamatory, or discriminatory content.</li>
+        <li><strong>Violate laws or regulations:</strong> You must comply with all applicable local, national, and international laws, including but not limited to anti-spam laws (CAN-SPAM, CASL, TCPA, GDPR), consumer protection laws, and healthcare regulations (HIPAA, if applicable).</li>
+        <li><strong>Send messages to individuals who have opted out:</strong> You must immediately honor opt-out requests and maintain an accurate suppression list.</li>
+        <li><strong>Collect data through deceptive means:</strong> You must not use Ringo to phish for personal information or collect data through deception.</li>
+        <li><strong>Impersonate another business or individual:</strong> Messages must be sent from and on behalf of your verified business.</li>
+        <li><strong>Attempt to reverse-engineer, decompile, or exploit the App:</strong> You must not attempt to extract source code, circumvent security measures, or exploit vulnerabilities.</li>
+        <li><strong>Use the Service to send messages unrelated to appointments:</strong> Ringo is an appointment reminder platform. Bulk marketing, political campaigns, and non-appointment communications are prohibited.</li>
+        <li><strong>Resell or sublicense access:</strong> You must not resell, sublicense, or provide access to the Service to third parties without our written consent.</li>
+      </ul>
+
+      <div class="callout-red callout">
+        <p>Violation of the Acceptable Use Policy may result in immediate suspension or termination of your account without refund. We reserve the right to report illegal activity to appropriate authorities.</p>
+      </div>
+
+      <!-- 7 -->
+      <h2 id="messaging">7. Messaging Compliance</h2>
+
+      <h3>7.1 Your Obligations</h3>
+      <p>As the Business User sending messages through Ringo, you are the sender of record and are solely responsible for:</p>
+      <ul>
+        <li><strong>Obtaining consent:</strong> You must obtain proper consent from your customers before sending them appointment reminders. This includes express consent for SMS (required by TCPA in the US and CASL in Canada), and compliance with WhatsApp Business Policy requiring prior business relationship.</li>
+        <li><strong>Maintaining opt-out mechanisms:</strong> You must honor all opt-out requests promptly. Ringo provides automated opt-out handling, but you are responsible for ensuring it is active and functioning.</li>
+        <li><strong>Message content compliance:</strong> You are responsible for ensuring all message content complies with applicable laws, industry regulations, and the terms of service of each communication channel (Meta's Business Messaging Policy, Twilio's Acceptable Use Policy, etc.).</li>
+        <li><strong>Industry-specific regulations:</strong> If you operate in a regulated industry (healthcare, legal, financial services), you are responsible for ensuring your use of Ringo complies with industry-specific regulations such as HIPAA, SOX, or other applicable standards.</li>
+      </ul>
+
+      <h3>7.2 WhatsApp Specific Terms</h3>
+      <p>Messages sent via WhatsApp must use pre-approved message templates as required by Meta's WhatsApp Business Platform Policy. Ringo provides pre-approved templates, but if you create custom templates, they are subject to Meta's review and approval process. Rejection of templates by Meta is not the responsibility of Ringo.</p>
+
+      <h3>7.3 SMS Specific Terms</h3>
+      <p>SMS messages are subject to carrier regulations and may be filtered or blocked by carriers. Message delivery is dependent on Twilio's network and carrier partnerships. Long messages exceeding 160 characters may be split into multiple segments, each consuming credits separately.</p>
+
+      <!-- 8 -->
+      <h2 id="customer-data">8. Customer Data Ownership & Responsibilities</h2>
+
+      <h3>8.1 Your Data Ownership</h3>
+      <p>You retain full ownership of all customer data you upload, create, or store in Ringo. This includes customer records, appointment data, custom templates, and any other content you provide. We do not claim any ownership rights to your data.</p>
+
+      <h3>8.2 License to Process</h3>
+      <p>By using the Service, you grant us a limited, non-exclusive license to process your data solely for the purpose of providing the Service — including storing data, rendering message templates, delivering messages, and generating analytics.</p>
+
+      <h3>8.3 Your Responsibilities as Data Controller</h3>
+      <p>For the purposes of data protection laws (GDPR, PIPEDA, CCPA), you are the Data Controller for your end customers' personal data. You are responsible for:</p>
+      <ul>
+        <li>Having a lawful basis for collecting and processing your customers' personal data</li>
+        <li>Providing your customers with appropriate privacy notices</li>
+        <li>Responding to data subject access requests from your customers</li>
+        <li>Ensuring the accuracy of customer data stored in Ringo</li>
+        <li>Deleting customer data when it is no longer necessary</li>
+      </ul>
+
+      <h3>8.4 Data Processing Agreement</h3>
+      <p>Ringo acts as a Data Processor on your behalf. A Data Processing Agreement (DPA) is available upon request for businesses that require one for GDPR compliance. Contact <a href="mailto:ringohelp@gmail.com">ringohelp@gmail.com</a> to request a DPA.</p>
+
+      <!-- 9 -->
+      <h2 id="ip">9. Intellectual Property</h2>
+
+      <h3>9.1 Our Intellectual Property</h3>
+      <p>The Service, including the App, its design, features, functionality, documentation, and all related intellectual property (trademarks, logos, code, algorithms, user interface designs), is owned by Ringo and protected by intellectual property laws. These Terms do not transfer any ownership rights to you.</p>
+
+      <h3>9.2 Limited License</h3>
+      <p>We grant you a limited, non-exclusive, non-transferable, revocable license to use the App for its intended business purpose, subject to these Terms. This license does not include the right to modify, distribute, sell, lease, or create derivative works based on the App.</p>
+
+      <h3>9.3 Template Content</h3>
+      <p>Suggested templates provided by Ringo are licensed for use within the Service. You may customize templates for your business use but may not redistribute, sell, or publish them outside the Service. Custom templates you create are your intellectual property.</p>
+
+      <h3>9.4 Feedback</h3>
+      <p>If you provide feedback, suggestions, or ideas about the Service, you grant us a perpetual, irrevocable, worldwide, royalty-free license to use, modify, and incorporate such feedback without obligation to you.</p>
+
+      <!-- 10 -->
+      <h2 id="third-party">10. Third-Party Services</h2>
+      <p>The Service integrates with third-party services for message delivery and other functionality. Your use of these integrations is subject to the respective third party's terms of service:</p>
+      <ul>
+        <li><strong>Apple:</strong> App Store Terms of Service, Apple Media Services Terms and Conditions</li>
+        <li><strong>Meta (WhatsApp & Messenger):</strong> WhatsApp Business Platform Terms, Meta Platform Terms</li>
+        <li><strong>Twilio (SMS):</strong> Twilio Terms of Service, Twilio Acceptable Use Policy</li>
+        <li><strong>SendGrid (Email):</strong> Twilio SendGrid Terms of Service</li>
+        <li><strong>Telegram:</strong> Telegram Terms of Service, Bot Developer Terms</li>
+        <li><strong>LINE:</strong> LINE Developers Agreement, LINE Messaging API Terms</li>
+      </ul>
+      <p>We are not responsible for the availability, reliability, or performance of third-party services. Changes to third-party service terms, pricing, or availability may affect the Service. We will notify you of material impacts where possible.</p>
+
+      <!-- 11 -->
+      <h2 id="disclaimers">11. Disclaimers</h2>
+      <p>THE SERVICE IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.</p>
+      <p>Without limiting the foregoing, we do not warrant that:</p>
+      <ul>
+        <li>The Service will be uninterrupted, error-free, or completely secure</li>
+        <li>Messages will be delivered to all recipients in all circumstances (delivery depends on third-party carriers, internet connectivity, and recipient device status)</li>
+        <li>Message delivery will occur at the exact scheduled time (minor delays may occur due to queue processing and provider latency)</li>
+        <li>The Service will reduce your no-show rate by any specific percentage (results vary by industry, customer base, and implementation)</li>
+        <li>Third-party services (Twilio, Meta, SendGrid, etc.) will be available at all times</li>
+      </ul>
+
+      <!-- 12 -->
+      <h2 id="limitation">12. Limitation of Liability</h2>
+      <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW:</p>
+      <ul>
+        <li>IN NO EVENT SHALL RINGO, ITS DIRECTORS, EMPLOYEES, AGENTS, OR AFFILIATES BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO LOSS OF REVENUE, LOSS OF PROFITS, LOSS OF BUSINESS, LOSS OF DATA, OR LOSS OF GOODWILL, ARISING OUT OF OR RELATED TO YOUR USE OF THE SERVICE.</li>
+        <li>RINGO'S TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THESE TERMS SHALL NOT EXCEED THE TOTAL AMOUNT YOU PAID TO RINGO IN THE TWELVE (12) MONTHS PRECEDING THE EVENT GIVING RISE TO THE CLAIM, OR ONE HUNDRED DOLLARS ($100 USD), WHICHEVER IS GREATER.</li>
+        <li>WE ARE NOT LIABLE FOR MISSED APPOINTMENTS, NO-SHOWS, OR ANY BUSINESS LOSSES RESULTING FROM MESSAGE DELIVERY FAILURES CAUSED BY THIRD-PARTY PROVIDERS, NETWORK OUTAGES, OR RECIPIENT DEVICE ISSUES.</li>
+      </ul>
+      <p>Some jurisdictions do not allow the exclusion or limitation of certain damages. In such jurisdictions, our liability is limited to the maximum extent permitted by law.</p>
+
+      <!-- 13 -->
+      <h2 id="indemnification">13. Indemnification</h2>
+      <p>You agree to indemnify, defend, and hold harmless Ringo and its officers, directors, employees, agents, and affiliates from and against any claims, liabilities, damages, losses, costs, and expenses (including reasonable attorney's fees) arising out of or related to:</p>
+      <ul>
+        <li>Your use of the Service</li>
+        <li>Your violation of these Terms</li>
+        <li>Your violation of any law or regulation, including anti-spam and data protection laws</li>
+        <li>Your violation of any third party's rights, including your end customers' privacy rights</li>
+        <li>The content of messages you send through the Service</li>
+        <li>Any claims by your end customers related to messages received through the Service</li>
+      </ul>
+
+      <!-- 14 -->
+      <h2 id="termination">14. Termination</h2>
+
+      <h3>14.1 Termination by You</h3>
+      <p>You may terminate your account at any time by deleting your account through the App (Settings → Account → Delete Account). Termination takes effect immediately. Unused credits are not refundable upon voluntary termination.</p>
+
+      <h3>14.2 Termination by Us</h3>
+      <p>We may suspend or terminate your account immediately, without prior notice, if:</p>
+      <ul>
+        <li>You violate these Terms, including the Acceptable Use Policy</li>
+        <li>You engage in fraudulent activity</li>
+        <li>Your use of the Service poses a security risk or legal liability</li>
+        <li>We are required to do so by law or regulation</li>
+        <li>A third-party provider (Meta, Twilio, etc.) suspends your messaging capabilities</li>
+      </ul>
+      <p>We will make reasonable efforts to notify you of the reason for suspension or termination, except where prohibited by law or where immediate action is necessary to prevent harm.</p>
+
+      <h3>14.3 Effect of Termination</h3>
+      <p>Upon termination, your right to use the Service ceases immediately. All pending reminders are cancelled. Your data is handled in accordance with our <a href="privacy-policy.html">Privacy Policy</a> Section 9 (Account & Data Deletion). Sections of these Terms that by their nature should survive termination (including Disclaimers, Limitation of Liability, Indemnification, and Dispute Resolution) shall survive.</p>
+
+      <!-- 15 -->
+      <h2 id="dispute">15. Dispute Resolution</h2>
+
+      <h3>15.1 Governing Law</h3>
+      <p>These Terms shall be governed by and construed in accordance with the laws of the Province of Ontario, Canada, without regard to its conflict of law provisions.</p>
+
+      <h3>15.2 Informal Resolution</h3>
+      <p>Before filing any formal dispute, you agree to first contact us at <a href="mailto:ringohelp@gmail.com">ringohelp@gmail.com</a> and attempt to resolve the dispute informally for at least 30 days. Most disputes can be resolved through direct communication.</p>
+
+      <h3>15.3 Arbitration</h3>
+      <p>If we cannot resolve the dispute informally, any dispute arising out of or relating to these Terms shall be resolved through binding arbitration conducted in accordance with the rules of the Canadian Arbitration Association. The arbitration shall be conducted in English in Toronto, Ontario, Canada.</p>
+
+      <h3>15.4 Class Action Waiver</h3>
+      <p>You agree that any dispute resolution proceedings will be conducted only on an individual basis and not in a class, consolidated, or representative action. If this class action waiver is found to be unenforceable, then the entirety of this arbitration provision shall be null and void.</p>
+
+      <h3>15.5 Exceptions</h3>
+      <p>Nothing in this section prevents either party from seeking injunctive or other equitable relief in court for matters related to intellectual property infringement, data security, or unauthorized access.</p>
+
+      <!-- 16 -->
+      <h2 id="changes">16. Changes to These Terms</h2>
+      <p>We reserve the right to modify these Terms at any time. When we make material changes:</p>
+      <ul>
+        <li>We will update the "Last Updated" date at the top of this page</li>
+        <li>We will notify you via in-app notification and/or email at least 30 days before material changes take effect</li>
+        <li>Your continued use of the Service after the effective date constitutes acceptance of the revised Terms</li>
+        <li>If you do not agree with the revised Terms, you must stop using the Service and delete your account before the changes take effect</li>
+      </ul>
+
+      <!-- 17 -->
+      <h2 id="general">17. General Provisions</h2>
+      <ul>
+        <li><strong>Entire Agreement:</strong> These Terms, together with the Privacy Policy, constitute the entire agreement between you and Ringo regarding the Service.</li>
+        <li><strong>Severability:</strong> If any provision of these Terms is found to be unenforceable, the remaining provisions shall continue in full force and effect.</li>
+        <li><strong>Waiver:</strong> Our failure to enforce any right or provision of these Terms shall not constitute a waiver of such right or provision.</li>
+        <li><strong>Assignment:</strong> You may not assign or transfer these Terms without our prior written consent. We may assign these Terms without restriction.</li>
+        <li><strong>Force Majeure:</strong> We shall not be liable for any failure or delay in performance resulting from circumstances beyond our reasonable control, including natural disasters, wars, terrorism, government actions, network failures, or third-party service outages.</li>
+        <li><strong>No Third-Party Beneficiaries:</strong> These Terms do not create any third-party beneficiary rights, except for the indemnified parties described in Section 13.</li>
+      </ul>
+
+      <!-- 18 -->
+      <h2 id="contact">18. Contact Us</h2>
+      <p>If you have any questions about these Terms of Service, please contact us:</p>
+      <ul>
+        <li><strong>Email:</strong> <a href="mailto:ringohelp@gmail.com">ringohelp@gmail.com</a></li>
+        <li><strong>Subject Line:</strong> "Terms Inquiry"</li>
+        <li><strong>Response Time:</strong> We aim to respond to all inquiries within 5 business days.</li>
+      </ul>
+
+      <div class="callout">
+        <p>Thank you for using Ringo. We're committed to helping your business grow by eliminating no-shows and making appointment management effortless.</p>
+      </div>
+
+    </article>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-copy">© 2026 Ringo. All rights reserved. · <a href="mailto:ringohelp@gmail.com" style="color: var(--primary); text-decoration: none;">ringohelp@gmail.com</a></div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-of-service.html">Terms of Service</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    const sections = document.querySelectorAll('.article h2[id]');
+    const navLinks = document.querySelectorAll('.sidebar-nav a');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => link.classList.remove('active'));
+          const activeLink = document.querySelector(`.sidebar-nav a[href="#${entry.target.id}"]`);
+          if (activeLink) activeLink.classList.add('active');
+        }
+      });
+    }, { rootMargin: '-80px 0px -70% 0px', threshold: 0 });
+    sections.forEach(section => observer.observe(section));
+  </script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amaankvofdd06021999.github.io/ringo-reminder/sitemap.xml

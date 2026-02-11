@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Your privacy matters. This policy explains what data Ringo collects, how we use it, and the choices you have." />
+  <meta name="author" content="Ringo" />
+  <meta name="robots" content="index, follow" />
+  <title>Privacy Policy — Ringo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --primary: #5A81FA;
+      --primary-hover: #4A6FE5;
+      --primary-light: rgba(90, 129, 250, 0.08);
+      --dark-blue: #2B318A;
+      --dark: #1F1F1F;
+      --gray-blue: #6A6E83;
+      --light-gray-blue: #A8B1CE;
+      --light-bg: #F7F8FC;
+      --light-blue-bg: #F2F5FF;
+      --accent: #FBB03B;
+      --white: #FFFFFF;
+      --border: rgba(168, 177, 206, 0.25);
+      --shadow-sm: 0 1px 3px rgba(43, 49, 138, 0.04);
+      --shadow-md: 0 4px 24px rgba(43, 49, 138, 0.06);
+      --radius-md: 16px;
+      --radius-lg: 24px;
+    }
+
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      letter-spacing: -1.4px;
+      color: var(--dark);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ─── NAV ─── */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border-bottom: 1px solid var(--border);
+      padding: 0 32px;
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -1.8px;
+      color: var(--dark-blue);
+      text-decoration: none;
+    }
+
+    .nav-logo-icon {
+      width: 32px;
+      height: 32px;
+      background: linear-gradient(135deg, var(--primary), var(--dark-blue));
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--gray-blue);
+      letter-spacing: -0.5px;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--dark); text-decoration: none; }
+
+    /* ─── PAGE HEADER ─── */
+    .page-header {
+      padding: 72px 32px 48px;
+      background: var(--light-bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .page-header-inner {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .page-header .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: -0.4px;
+      border-radius: 100px;
+      margin-bottom: 16px;
+    }
+
+    .page-header h1 {
+      font-size: 44px;
+      font-weight: 800;
+      letter-spacing: -2.8px;
+      line-height: 1.08;
+      color: var(--dark);
+      margin-bottom: 12px;
+    }
+
+    .page-header .subtitle {
+      font-size: 17px;
+      color: var(--gray-blue);
+      letter-spacing: -0.6px;
+      line-height: 1.6;
+    }
+
+    .page-meta {
+      display: flex;
+      gap: 24px;
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .page-meta-item {
+      font-size: 13px;
+      color: var(--light-gray-blue);
+      letter-spacing: -0.3px;
+      font-weight: 500;
+    }
+
+    .page-meta-item strong {
+      color: var(--gray-blue);
+      font-weight: 600;
+    }
+
+    /* ─── CONTENT LAYOUT ─── */
+    .content-wrapper {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 48px 32px 120px;
+      gap: 64px;
+    }
+
+    /* Sidebar TOC */
+    .sidebar {
+      position: sticky;
+      top: 96px;
+      align-self: start;
+      max-height: calc(100vh - 120px);
+      overflow-y: auto;
+    }
+
+    .sidebar-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: var(--light-gray-blue);
+      margin-bottom: 16px;
+    }
+
+    .sidebar-nav {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .sidebar-nav a {
+      display: block;
+      padding: 7px 12px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--gray-blue);
+      letter-spacing: -0.4px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: all 0.2s;
+      line-height: 1.4;
+    }
+
+    .sidebar-nav a:hover {
+      background: var(--light-bg);
+      color: var(--dark);
+      text-decoration: none;
+    }
+
+    .sidebar-nav a.active {
+      background: var(--primary-light);
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    /* Article */
+    .article { max-width: 720px; }
+
+    .article h2 {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -1.8px;
+      line-height: 1.15;
+      color: var(--dark);
+      margin-top: 56px;
+      margin-bottom: 16px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .article h2:first-child {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
+
+    .article h3 {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -1px;
+      line-height: 1.25;
+      color: var(--dark-blue);
+      margin-top: 32px;
+      margin-bottom: 10px;
+    }
+
+    .article p {
+      font-size: 15.5px;
+      line-height: 1.7;
+      color: var(--gray-blue);
+      letter-spacing: -0.5px;
+      margin-bottom: 16px;
+    }
+
+    .article ul, .article ol {
+      margin: 0 0 16px 0;
+      padding-left: 24px;
+    }
+
+    .article li {
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--gray-blue);
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    .article li strong { color: var(--dark); }
+
+    .article table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0 24px;
+      font-size: 14px;
+      letter-spacing: -0.4px;
+    }
+
+    .article table th {
+      text-align: left;
+      padding: 12px 16px;
+      background: var(--light-bg);
+      font-weight: 700;
+      color: var(--dark);
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+    }
+
+    .article table td {
+      padding: 11px 16px;
+      border: 1px solid var(--border);
+      color: var(--gray-blue);
+      line-height: 1.5;
+      vertical-align: top;
+    }
+
+    .callout {
+      background: var(--light-blue-bg);
+      border-left: 3px solid var(--primary);
+      border-radius: 0 12px 12px 0;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+
+    .callout p {
+      color: var(--dark-blue);
+      font-weight: 500;
+      margin-bottom: 0;
+    }
+
+    .callout-warning {
+      background: rgba(251, 176, 59, 0.08);
+      border-left-color: var(--accent);
+    }
+
+    .callout-warning p { color: #92600A; }
+
+    /* ─── FOOTER ─── */
+    .footer {
+      padding: 40px 32px;
+      border-top: 1px solid var(--border);
+      background: var(--light-bg);
+    }
+
+    .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-copy {
+      font-size: 13px;
+      color: var(--light-gray-blue);
+      letter-spacing: -0.3px;
+      font-weight: 500;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .footer-links a {
+      font-size: 13px;
+      color: var(--gray-blue);
+      letter-spacing: -0.4px;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover { color: var(--primary); text-decoration: none; }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 900px) {
+      .content-wrapper { grid-template-columns: 1fr; gap: 0; }
+      .sidebar { display: none; }
+      .page-header h1 { font-size: 32px; letter-spacing: -2px; }
+    }
+
+    @media (max-width: 600px) {
+      .page-header { padding: 48px 20px 32px; }
+      .content-wrapper { padding: 32px 20px 80px; }
+      .page-meta { flex-direction: column; gap: 8px; }
+      .nav-links { display: none; }
+      .footer-inner { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">R</div>
+        Ringo
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy-policy.html" style="color: var(--dark);">Privacy Policy</a></li>
+        <li><a href="terms-of-service.html">Terms of Service</a></li>
+        <li><a href="mailto:ringohelp@gmail.com">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <div class="page-header-inner">
+      <span class="badge">🔒 Legal</span>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">Your privacy matters. This policy explains what data Ringo collects, how we use it, and the choices you have.</p>
+      <div class="page-meta">
+        <div class="page-meta-item"><strong>Effective Date:</strong> February 11, 2026</div>
+        <div class="page-meta-item"><strong>Last Updated:</strong> February 11, 2026</div>
+        <div class="page-meta-item"><strong>Version:</strong> 1.0</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENT -->
+  <div class="content-wrapper">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-title">On this page</div>
+      <ul class="sidebar-nav" id="sidebarNav">
+        <li><a href="#overview" class="active">Overview</a></li>
+        <li><a href="#data-we-collect">Data We Collect</a></li>
+        <li><a href="#how-we-use">How We Use Data</a></li>
+        <li><a href="#data-sharing">Data Sharing</a></li>
+        <li><a href="#third-party-services">Third-Party Services</a></li>
+        <li><a href="#data-retention">Data Retention</a></li>
+        <li><a href="#data-security">Data Security</a></li>
+        <li><a href="#your-rights">Your Rights</a></li>
+        <li><a href="#account-deletion">Account Deletion</a></li>
+        <li><a href="#childrens-privacy">Children's Privacy</a></li>
+        <li><a href="#international">International Transfers</a></li>
+        <li><a href="#gdpr">GDPR (EU/EEA)</a></li>
+        <li><a href="#ccpa">CCPA (California)</a></li>
+        <li><a href="#pipeda">PIPEDA (Canada)</a></li>
+        <li><a href="#cookies">Cookies & Tracking</a></li>
+        <li><a href="#changes">Changes to Policy</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </aside>
+
+    <!-- Article -->
+    <article class="article">
+
+      <!-- 1. OVERVIEW -->
+      <h2 id="overview">1. Overview</h2>
+      <p>Ringo ("we," "our," or "us") operates the Ringo mobile application (the "App"), available on Apple's App Store. Ringo is an appointment reminder platform for small businesses that enables sending reminders through multiple communication channels including WhatsApp, SMS, Email, Telegram, Facebook Messenger, and LINE.</p>
+      <p>This Privacy Policy describes what personal data we collect, how we collect it, all uses of that data, who we share it with, how we protect it, and the rights and choices available to you regarding your information. This policy applies to all users of the Ringo App, including business account holders ("Business Users") and the end customers who receive appointment reminders ("End Customers").</p>
+
+      <div class="callout">
+        <p>By downloading, installing, or using the Ringo App, you acknowledge that you have read and understood this Privacy Policy. If you do not agree with our data practices, please do not use the App.</p>
+      </div>
+
+      <!-- 2. DATA WE COLLECT -->
+      <h2 id="data-we-collect">2. Data We Collect</h2>
+      <p>We collect the minimum data necessary to provide our services. Below is a comprehensive disclosure of all data types we collect, categorized per Apple's App Privacy guidelines.</p>
+
+      <h3>2.1 Data You Provide Directly</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Data Type</th>
+            <th>Examples</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Account Information</strong></td>
+            <td>Name, email address, phone number, password (hashed)</td>
+            <td>Account creation, authentication, account recovery</td>
+          </tr>
+          <tr>
+            <td><strong>Business Profile</strong></td>
+            <td>Business name, address, industry type, operating hours, logo</td>
+            <td>Business identification, template personalization</td>
+          </tr>
+          <tr>
+            <td><strong>Customer Records</strong></td>
+            <td>Customer names, phone numbers, email addresses, preferred communication channel, tags, notes</td>
+            <td>Delivering appointment reminders to end customers</td>
+          </tr>
+          <tr>
+            <td><strong>Appointment Data</strong></td>
+            <td>Date, time, service type, duration, staff assignment, appointment status, notes</td>
+            <td>Scheduling and sending reminders</td>
+          </tr>
+          <tr>
+            <td><strong>Message Content</strong></td>
+            <td>Custom template text, personalized message content</td>
+            <td>Rendering and delivering reminder messages</td>
+          </tr>
+          <tr>
+            <td><strong>Payment Information</strong></td>
+            <td>Transaction records (Apple manages payment details; we do not store credit card numbers)</td>
+            <td>Credit purchases, billing history, invoicing</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>2.2 Data Collected Automatically</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Data Type</th>
+            <th>Examples</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Usage Data</strong></td>
+            <td>Features accessed, screens viewed, actions taken (e.g., reminders sent, templates created), session duration</td>
+            <td>Product improvement, analytics, troubleshooting</td>
+          </tr>
+          <tr>
+            <td><strong>Device Information</strong></td>
+            <td>Device model, operating system version, app version, device language, timezone</td>
+            <td>Compatibility, localization, debugging</td>
+          </tr>
+          <tr>
+            <td><strong>Crash & Performance Data</strong></td>
+            <td>Crash logs, performance metrics, error reports</td>
+            <td>Stability improvement, bug fixing</td>
+          </tr>
+          <tr>
+            <td><strong>Message Delivery Metadata</strong></td>
+            <td>Delivery status, read receipts (where available), channel used, timestamps</td>
+            <td>Delivery confirmation, analytics, retry logic</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>2.3 Data We Do NOT Collect</h3>
+      <ul>
+        <li><strong>Precise location data:</strong> We do not access GPS, Bluetooth, or Wi-Fi-based location.</li>
+        <li><strong>Health or fitness data:</strong> We do not collect any health-related information.</li>
+        <li><strong>Financial information:</strong> All payment processing is handled by Apple's In-App Purchase system. We never see, store, or process credit card numbers, bank account details, or Apple Pay credentials.</li>
+        <li><strong>Browsing history:</strong> We do not track your web browsing activity.</li>
+        <li><strong>Contacts access (without consent):</strong> We only access your device contacts if you explicitly grant permission for the purpose of importing customers. Access can be revoked at any time in iOS Settings.</li>
+        <li><strong>Advertising identifiers (IDFA):</strong> We do not use Apple's Identifier for Advertisers and do not participate in ad tracking.</li>
+      </ul>
+
+      <!-- 3. HOW WE USE DATA -->
+      <h2 id="how-we-use">3. How We Use Your Data</h2>
+      <p>We use the data we collect exclusively for the following purposes:</p>
+      <ul>
+        <li><strong>Providing the Service:</strong> Creating and managing your account, storing your business profile, managing customer records, scheduling appointments, and delivering reminder messages through your selected channels.</li>
+        <li><strong>Message Delivery:</strong> Routing reminder messages through third-party providers (Twilio, Meta, SendGrid, Telegram, LINE) on your behalf. Customer phone numbers and email addresses are shared with these providers solely for message delivery.</li>
+        <li><strong>Billing & Credits:</strong> Processing credit purchases via Apple In-App Purchase, maintaining credit balance, generating invoices and transaction history.</li>
+        <li><strong>Analytics & Reporting:</strong> Generating delivery reports, confirmation rates, no-show analytics, and other business metrics displayed in your dashboard.</li>
+        <li><strong>Product Improvement:</strong> Analyzing aggregate usage patterns to improve features, fix bugs, and optimize performance. This data is anonymized and never linked to individual end customers.</li>
+        <li><strong>Customer Support:</strong> Responding to your support requests and troubleshooting issues.</li>
+        <li><strong>Security:</strong> Detecting and preventing fraud, abuse, and unauthorized access.</li>
+        <li><strong>Legal Compliance:</strong> Meeting legal obligations, responding to lawful requests, and enforcing our Terms of Service.</li>
+      </ul>
+
+      <div class="callout-warning callout">
+        <p>We do NOT use your data for advertising, sell your data to third parties, build advertising profiles, or use your end customers' data for any purpose other than delivering the reminders you schedule.</p>
+      </div>
+
+      <!-- 4. DATA SHARING -->
+      <h2 id="data-sharing">4. Data Sharing & Disclosure</h2>
+      <p>We share data only as necessary to provide the service. All third parties with whom we share user data are contractually required to provide the same or equal protection of user data as described in this Privacy Policy.</p>
+
+      <h3>4.1 Third-Party Service Providers</h3>
+      <p>We share data with the following categories of service providers, solely for the purposes described:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Provider Category</th>
+            <th>Provider(s)</th>
+            <th>Data Shared</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>SMS Delivery</strong></td>
+            <td>Twilio, Inc.</td>
+            <td>Customer phone number, message content</td>
+            <td>Sending SMS/MMS reminders</td>
+          </tr>
+          <tr>
+            <td><strong>WhatsApp Delivery</strong></td>
+            <td>Meta Platforms, Inc.</td>
+            <td>Customer phone number, template ID, variable values</td>
+            <td>Sending WhatsApp reminders</td>
+          </tr>
+          <tr>
+            <td><strong>Email Delivery</strong></td>
+            <td>Twilio SendGrid / Amazon SES</td>
+            <td>Customer email address, message content</td>
+            <td>Sending email reminders</td>
+          </tr>
+          <tr>
+            <td><strong>Telegram Delivery</strong></td>
+            <td>Telegram FZ-LLC</td>
+            <td>Customer Telegram user ID, message content</td>
+            <td>Sending Telegram reminders</td>
+          </tr>
+          <tr>
+            <td><strong>Messenger Delivery</strong></td>
+            <td>Meta Platforms, Inc.</td>
+            <td>Customer Messenger ID, message content</td>
+            <td>Sending Messenger reminders</td>
+          </tr>
+          <tr>
+            <td><strong>LINE Delivery</strong></td>
+            <td>LY Corporation</td>
+            <td>Customer LINE user ID, message content</td>
+            <td>Sending LINE reminders</td>
+          </tr>
+          <tr>
+            <td><strong>Analytics</strong></td>
+            <td>Mixpanel / Amplitude</td>
+            <td>Anonymized usage events, device type, app version</td>
+            <td>Product analytics (no PII)</td>
+          </tr>
+          <tr>
+            <td><strong>Crash Reporting</strong></td>
+            <td>Sentry / Firebase Crashlytics</td>
+            <td>Crash logs, device info, app state</td>
+            <td>Bug fixing, stability</td>
+          </tr>
+          <tr>
+            <td><strong>Cloud Infrastructure</strong></td>
+            <td>Amazon Web Services (AWS)</td>
+            <td>All service data (encrypted)</td>
+            <td>Hosting, storage, compute</td>
+          </tr>
+          <tr>
+            <td><strong>Push Notifications</strong></td>
+            <td>Apple APNs / Firebase Cloud Messaging</td>
+            <td>Device token, notification payload</td>
+            <td>Delivering push notifications</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>4.2 Legal Requirements</h3>
+      <p>We may disclose your data if required to do so by law, or in the good faith belief that such action is necessary to comply with a legal obligation, protect and defend our rights or property, prevent fraud, or protect the personal safety of users or the public.</p>
+
+      <h3>4.3 Business Transfers</h3>
+      <p>In the event of a merger, acquisition, or sale of assets, your personal data may be transferred. We will provide notice before your data is transferred and becomes subject to a different privacy policy.</p>
+
+      <h3>4.4 What We Never Do</h3>
+      <ul>
+        <li>We never sell your personal data or your end customers' data to any third party.</li>
+        <li>We never share data with advertising networks.</li>
+        <li>We never use your end customers' data to contact them independently of your instructions.</li>
+        <li>We never use your data to train machine learning models without explicit consent.</li>
+      </ul>
+
+      <!-- 5. THIRD-PARTY SERVICES -->
+      <h2 id="third-party-services">5. Third-Party SDKs & Services</h2>
+      <p>The Ringo App integrates the following third-party SDKs. Each SDK may collect data as described in their respective privacy policies. We have reviewed each SDK's data practices and confirmed they meet our privacy standards.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>SDK</th>
+            <th>Data Collected</th>
+            <th>Privacy Policy</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Firebase Cloud Messaging</strong></td>
+            <td>Device token, instance ID</td>
+            <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a></td>
+          </tr>
+          <tr>
+            <td><strong>Sentry</strong></td>
+            <td>Crash data, device info, app state</td>
+            <td><a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Sentry Privacy</a></td>
+          </tr>
+          <tr>
+            <td><strong>Mixpanel</strong></td>
+            <td>Anonymized usage events</td>
+            <td><a href="https://mixpanel.com/legal/privacy-policy/" target="_blank" rel="noopener">Mixpanel Privacy</a></td>
+          </tr>
+          <tr>
+            <td><strong>StoreKit 2 (Apple)</strong></td>
+            <td>Transaction data (managed by Apple)</td>
+            <td><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy</a></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>All third-party SDKs include required privacy manifests and valid signatures as mandated by Apple (effective May 2024). Required Reason API declarations are included in the app's privacy manifest.</p>
+
+      <!-- 6. DATA RETENTION -->
+      <h2 id="data-retention">6. Data Retention & Deletion</h2>
+      <p>We retain your data only as long as necessary to provide the service or as required by law.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Data Type</th>
+            <th>Retention Period</th>
+            <th>After Deletion</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Account information</td>
+            <td>Until account deletion</td>
+            <td>Deleted within 30 days</td>
+          </tr>
+          <tr>
+            <td>Business profile</td>
+            <td>Until account deletion</td>
+            <td>Deleted within 30 days</td>
+          </tr>
+          <tr>
+            <td>Customer records</td>
+            <td>Until deleted by Business User or account deletion</td>
+            <td>Permanently removed within 30 days</td>
+          </tr>
+          <tr>
+            <td>Appointment data</td>
+            <td>24 months after appointment date</td>
+            <td>Automatically purged</td>
+          </tr>
+          <tr>
+            <td>Message delivery logs</td>
+            <td>12 months</td>
+            <td>Automatically purged</td>
+          </tr>
+          <tr>
+            <td>Billing & transaction records</td>
+            <td>7 years (legal/tax requirement)</td>
+            <td>Retained as required by law</td>
+          </tr>
+          <tr>
+            <td>Analytics data</td>
+            <td>24 months (anonymized)</td>
+            <td>Automatically purged</td>
+          </tr>
+          <tr>
+            <td>Crash reports</td>
+            <td>90 days</td>
+            <td>Automatically purged</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- 7. DATA SECURITY -->
+      <h2 id="data-security">7. Data Security</h2>
+      <p>We implement industry-standard security measures to protect your data:</p>
+      <ul>
+        <li><strong>Encryption at rest:</strong> All personal data stored in our databases is encrypted using AES-256 encryption.</li>
+        <li><strong>Encryption in transit:</strong> All data transmitted between the app and our servers uses TLS 1.3.</li>
+        <li><strong>Authentication:</strong> Sign in with Apple is the primary authentication method. Optional biometric app lock (Face ID / Touch ID) is available.</li>
+        <li><strong>Access control:</strong> Role-based access control (RBAC) ensures team members only see data relevant to their role.</li>
+        <li><strong>Infrastructure security:</strong> Our servers are hosted on AWS with SOC 2 Type II compliance, automated patching, and network isolation.</li>
+        <li><strong>Audit logging:</strong> All sensitive operations (data access, message sending, billing transactions) are logged with timestamps and actor identification.</li>
+        <li><strong>Penetration testing:</strong> We conduct quarterly security assessments with third-party security firms.</li>
+        <li><strong>Password security:</strong> Passwords are hashed using bcrypt with per-user salts. We never store plaintext passwords.</li>
+      </ul>
+
+      <!-- 8. YOUR RIGHTS -->
+      <h2 id="your-rights">8. Your Rights & Choices</h2>
+      <p>Depending on your jurisdiction, you have the following rights regarding your personal data:</p>
+      <ul>
+        <li><strong>Access:</strong> You can request a copy of all personal data we hold about you.</li>
+        <li><strong>Correction:</strong> You can update or correct your personal data at any time through the App's Settings.</li>
+        <li><strong>Deletion:</strong> You can delete your account and all associated data (see Section 9 below).</li>
+        <li><strong>Export:</strong> You can export your customer records, appointment data, and analytics as CSV files from the App.</li>
+        <li><strong>Restrict Processing:</strong> You can request that we restrict how we process your data.</li>
+        <li><strong>Object:</strong> You can object to data processing based on legitimate interests.</li>
+        <li><strong>Withdraw Consent:</strong> Where we process data based on consent, you can withdraw consent at any time.</li>
+        <li><strong>Revoke Permissions:</strong> You can revoke the App's access to Contacts, Notifications, and other iOS permissions at any time via iOS Settings.</li>
+      </ul>
+      <p>To exercise any of these rights, contact us at <a href="mailto:ringohelp@gmail.com">ringohelp@gmail.com</a>. We will respond within 30 days (or sooner where required by law).</p>
+
+      <!-- 9. ACCOUNT DELETION -->
+      <h2 id="account-deletion">9. Account & Data Deletion</h2>
+
+      <div class="callout">
+        <p>You can delete your Ringo account and all associated data directly from within the App. No email or support ticket is required.</p>
+      </div>
+
+      <h3>9.1 How to Delete Your Account</h3>
+      <ol>
+        <li>Open the Ringo App</li>
+        <li>Go to <strong>Settings</strong> (bottom tab bar)</li>
+        <li>Tap <strong>Account</strong></li>
+        <li>Tap <strong>Delete Account</strong></li>
+        <li>Confirm deletion by entering your password or authenticating with Face ID / Touch ID</li>
+        <li>Your account will be scheduled for deletion</li>
+      </ol>
+
+      <h3>9.2 What Happens When You Delete</h3>
+      <ul>
+        <li><strong>Immediate:</strong> Your account is deactivated. You are logged out. All pending reminders are cancelled.</li>
+        <li><strong>Within 30 days:</strong> All personal data is permanently deleted from our active systems, including your business profile, customer records, appointment history, templates, and analytics.</li>
+        <li><strong>Retained by law:</strong> Billing and transaction records are retained for 7 years as required by tax and financial regulations. These records are minimal (transaction IDs, amounts, dates) and do not include customer PII.</li>
+        <li><strong>Active subscriptions:</strong> If you have auto-top-up enabled, you must cancel it before deletion. The App will guide you to manage active subscriptions in iOS Settings.</li>
+        <li><strong>Third-party data:</strong> We send deletion requests to all third-party providers (Twilio, Meta, SendGrid, etc.) to remove data associated with your account.</li>
+      </ul>
+
+      <h3>9.3 Alternative: Data Export Before Deletion</h3>
+      <p>Before deleting your account, you can export all your data by going to Settings → Data & Privacy → Export My Data. This generates a downloadable archive containing your customer records, appointment history, message logs, and analytics in CSV format.</p>
+
+      <!-- 10. CHILDREN'S PRIVACY -->
+      <h2 id="childrens-privacy">10. Children's Privacy</h2>
+      <p>Ringo is a B2B application designed for use by business owners and their authorized staff. The App is not directed at children under the age of 18. We do not knowingly collect personal information from children under 18. If you are a parent or guardian and believe your child has provided us with personal data, please contact us at <a href="mailto:ringohelp@gmail.com">ringohelp@gmail.com</a> and we will promptly delete such information.</p>
+
+      <!-- 11. INTERNATIONAL TRANSFERS -->
+      <h2 id="international">11. International Data Transfers</h2>
+      <p>Ringo operates globally and your data may be transferred to and processed in countries other than your country of residence, including the United States and Canada, where our servers and third-party service providers are located. When we transfer data internationally, we ensure appropriate safeguards are in place:</p>
+      <ul>
+        <li><strong>Standard Contractual Clauses (SCCs):</strong> For transfers from the EU/EEA, we use EU-approved Standard Contractual Clauses.</li>
+        <li><strong>Data Processing Agreements:</strong> All third-party providers have executed Data Processing Agreements (DPAs) that include adequate safeguards.</li>
+        <li><strong>AWS Region Selection:</strong> Where possible, your data is stored in the AWS region closest to your business's operating country to minimize cross-border transfers.</li>
+      </ul>
+
+      <!-- 12. GDPR -->
+      <h2 id="gdpr">12. GDPR — European Union & EEA Users</h2>
+      <p>If you are located in the European Union or European Economic Area, the following additional provisions apply:</p>
+
+      <h3>12.1 Legal Basis for Processing</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Processing Activity</th>
+            <th>Legal Basis</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Account creation & service delivery</td>
+            <td>Performance of contract (Art. 6(1)(b))</td>
+          </tr>
+          <tr>
+            <td>Sending reminders on your behalf</td>
+            <td>Performance of contract (Art. 6(1)(b))</td>
+          </tr>
+          <tr>
+            <td>Analytics & product improvement</td>
+            <td>Legitimate interest (Art. 6(1)(f))</td>
+          </tr>
+          <tr>
+            <td>Billing & tax record retention</td>
+            <td>Legal obligation (Art. 6(1)(c))</td>
+          </tr>
+          <tr>
+            <td>Contacts access for customer import</td>
+            <td>Consent (Art. 6(1)(a))</td>
+          </tr>
+          <tr>
+            <td>Push notifications</td>
+            <td>Consent (Art. 6(1)(a))</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>12.2 Data Controller & Processor</h3>
+      <p>Ringo acts as a <strong>Data Processor</strong> on behalf of the Business User (the <strong>Data Controller</strong>) with respect to end customer data. For Business User account data, Ringo acts as the Data Controller. A Data Processing Agreement (DPA) is available upon request for Business Users who require one.</p>
+
+      <h3>12.3 Your GDPR Rights</h3>
+      <p>In addition to the rights listed in Section 8, EU/EEA users have the right to lodge a complaint with their local Data Protection Authority (DPA). You also have the right to data portability — receiving your data in a structured, commonly used, machine-readable format (CSV).</p>
+
+      <!-- 13. CCPA -->
+      <h2 id="ccpa">13. CCPA — California Users</h2>
+      <p>If you are a California resident, the California Consumer Privacy Act (CCPA) provides you with additional rights:</p>
+      <ul>
+        <li><strong>Right to Know:</strong> You have the right to request that we disclose the categories and specific pieces of personal information we have collected about you.</li>
+        <li><strong>Right to Delete:</strong> You have the right to request deletion of your personal information.</li>
+        <li><strong>Right to Opt-Out of Sale:</strong> We do not sell personal information. There is no need to opt out because no sale occurs.</li>
+        <li><strong>Right to Non-Discrimination:</strong> We will not discriminate against you for exercising your CCPA rights.</li>
+      </ul>
+      <p>To submit a CCPA request, email <a href="mailto:ringohelp@gmail.com">ringohelp@gmail.com</a> with the subject line "CCPA Request." We will verify your identity and respond within 45 days.</p>
+
+      <!-- 14. PIPEDA -->
+      <h2 id="pipeda">14. PIPEDA — Canadian Users</h2>
+      <p>If you are a Canadian resident, the Personal Information Protection and Electronic Documents Act (PIPEDA) provides additional privacy protections:</p>
+      <ul>
+        <li><strong>Consent:</strong> We obtain meaningful consent before collecting, using, or disclosing your personal information. You can withdraw consent at any time.</li>
+        <li><strong>Purpose Limitation:</strong> We collect personal information only for purposes a reasonable person would consider appropriate under the circumstances.</li>
+        <li><strong>Access & Correction:</strong> You have the right to access and correct your personal information held by us.</li>
+        <li><strong>Accountability:</strong> We are responsible for personal information in our possession, including information transferred to third-party processors.</li>
+        <li><strong>Complaints:</strong> You have the right to file a complaint with the Office of the Privacy Commissioner of Canada.</li>
+      </ul>
+      <p>Ringo's Data Protection Officer can be reached at <a href="mailto:ringohelp@gmail.com">ringohelp@gmail.com</a>.</p>
+
+      <!-- 15. COOKIES -->
+      <h2 id="cookies">15. Cookies & Tracking Technologies</h2>
+      <p>The Ringo iOS App does not use cookies. Our companion website (ringo.app) uses essential cookies only for basic functionality (session management, security). We do not use advertising cookies or tracking pixels on our website. Analytics on the website are privacy-friendly and do not track individual users across sites.</p>
+
+      <!-- 16. CHANGES -->
+      <h2 id="changes">16. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect changes in our practices, technology, legal requirements, or other factors. When we make material changes:</p>
+      <ul>
+        <li>We will update the "Last Updated" date at the top of this page.</li>
+        <li>We will notify you via in-app notification and/or email at least 14 days before material changes take effect.</li>
+        <li>We will request renewed consent where required by applicable law.</li>
+        <li>Previous versions of this policy will be archived and available upon request.</li>
+      </ul>
+
+      <!-- 17. CONTACT -->
+      <h2 id="contact">17. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, want to exercise your data rights, or have a privacy concern, please contact us:</p>
+      <ul>
+        <li><strong>Email:</strong> <a href="mailto:ringohelp@gmail.com">ringohelp@gmail.com</a></li>
+        <li><strong>Subject Line:</strong> "Privacy Inquiry" for general questions, "Data Request" for access/deletion requests, "CCPA Request" or "GDPR Request" for jurisdiction-specific requests</li>
+        <li><strong>Response Time:</strong> We aim to respond to all privacy-related inquiries within 5 business days, and fulfill data requests within 30 days.</li>
+      </ul>
+
+    </article>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-copy">© 2026 Ringo. All rights reserved. · <a href="mailto:ringohelp@gmail.com" style="color: var(--primary); text-decoration: none;">ringohelp@gmail.com</a></div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-of-service.html">Terms of Service</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    // Active sidebar link tracking
+    const sections = document.querySelectorAll('.article h2[id]');
+    const navLinks = document.querySelectorAll('.sidebar-nav a');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => link.classList.remove('active'));
+          const activeLink = document.querySelector(`.sidebar-nav a[href="#${entry.target.id}"]`);
+          if (activeLink) activeLink.classList.add('active');
+        }
+      });
+    }, { rootMargin: '-80px 0px -70% 0px', threshold: 0 });
+
+    sections.forEach(section => observer.observe(section));
+  </script>
+</body>
+</html>
